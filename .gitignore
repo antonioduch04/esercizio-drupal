@@ -1,0 +1,16 @@
+# File del Mac
+.DS_Store
+
+# Scaricati da Composer
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+
+# Impostazioni private
+/web/sites/*/settings.php
+/web/sites/*/settings.*.php
+
+# File caricati nel sito
+/web/sites/*/files/

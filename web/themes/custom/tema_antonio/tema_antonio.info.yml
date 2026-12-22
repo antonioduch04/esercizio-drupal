@@ -1,0 +1,7 @@
+name: Tema Antonio
+type: theme
+description: Il mio prima tema Drupal.
+core_version_requirement: ^11
+base theme: false
+libraries:
+  - tema_antonio/global-styling
